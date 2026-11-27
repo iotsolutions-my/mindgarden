@@ -1,5 +1,14 @@
 # MindGarden changelog
 
+## v3.34.2 — Smart City fix: ships sailed through each other
+- Fixed: cargo ships could sail straight through cruise ships. All ships followed the same centre line of a sea route, and each cruise ship shared its seaport's dock with the cargo ship.
+- New sea traffic rules:
+  - **Keep to your side:** ships keep to the right-hand side of the channel, so ships going opposite ways pass side by side.
+  - **Safe distance:** a ship following another in the same lane slows and waits. The gap depends on ship size; the cruise ship is the longest.
+  - **Gentle turns:** ships turn smoothly at corners instead of snapping round.
+- **Separate cruise berth:** cruise ships now berth on their own spot at least 2 tiles from any other dock. Their way out to sea keeps clear of other docks, so they never block or clip a cargo ship coming or going.
+- **Tested:** 10 minutes of simulated sea traffic in three harbour layouts, including a crowded one with ports side by side. Ships overlapped 1,440 times before the fix and 0 times after, and every ship kept moving, none stuck.
+
 ## v3.34.1 — Fix: Sentence Detective answers pushed the page sideways on phones
 - Fixed: in harder Sentence Detective puzzles, long answer words such as "straightforward" made the row of 4 answers wider than a phone screen. The last answer was cut off and the game card slid sideways when touched. On a 360-pixel phone the row was 191 pixels too wide.
 - The answers are now a 2 × 2 grid. Very long words wrap inside their button, and each button is bigger and easier to tap.
