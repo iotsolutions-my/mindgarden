@@ -1,5 +1,25 @@
 # MindGarden changelog
 
+## v3.34.3 — Smart City: gentler rain rhythm; fishing jetties never sit over land
+**🌧️ Rain once every 2–3 days, at different times of day**
+- It rained too often: about 2 days in 3 during the monsoon months. Rain now follows a steady rhythm:
+  - Monsoon months (November to January): one rainy day every 2–3 days (about 38% of days).
+  - Inter-monsoon and the rest of the year: every 2–3 days.
+  - Dry mid-year months (June to September): every 3–4 days.
+- Each rainy day has its own time: 🌧️ rain this morning, this afternoon, this evening or tonight. Thunderstorms (⛈️) come in the afternoon or evening, with lightning.
+- Rain falls only during that part of the day/night cycle. The status bar says when, for example "Rain this evening".
+- Dry days are sunny or cloudy, with some hazy days in the dry season or when pollution is high.
+
+**🎣 Fishing jetty fix**
+- Fixed: a jetty could stick its pier out over land.
+  - A road bridge over the sea counted as "next to the sea".
+  - A jetty whose neighbouring sea was later filled in had no water to face, so it pointed north by default.
+- Now:
+  - Jetties and beaches need real open sea beside them; a bridge doesn't count.
+  - The pier always points toward the most open water.
+  - If the coast is later reshaped so no sea remains, the jetty keeps a short deck on its own tile, with no pier over land and no boats.
+  - Fishing boats only appear on open sea.
+
 ## v3.34.2 — Smart City fix: ships sailed through each other
 - Fixed: cargo ships could sail straight through cruise ships. All ships followed the same centre line of a sea route, and each cruise ship shared its seaport's dock with the cargo ship.
 - New sea traffic rules:
