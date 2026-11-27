@@ -1,0 +1,71 @@
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#22392f;background:#f3f7f1;font-size:17px;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}body{margin:0}button,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #eeaf64;outline-offset:2px}
+.wrap{max-width:680px;margin:auto;padding:14px 12px 48px}
+.hero{border-radius:22px;padding:16px 18px 18px;color:#fff;background:linear-gradient(120deg,#164c3c,#2f7b5c)}
+.hero-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;background:#ffffff26;border-radius:12px;padding:8px 14px;font-weight:650}
+.hero h1{font-size:1.7rem;margin:12px 0 2px}.hero p{margin:4px 0 0;color:#e3f2dc}
+.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.ctrl{display:flex;flex-direction:column;gap:5px;font-size:.95rem;font-weight:650;color:#2c4e3f}
+.ctrl select{width:100%;min-height:48px;border:2px solid #c3d8c7;border-radius:12px;background:#fff;padding:8px 10px;color:#22392f}
+.ctrl small{font-weight:400;color:#4f6a5b;font-size:.9rem;line-height:1.35}
+.ctrl.wide{grid-column:1/-1}
+.card{background:#fff;border:1px solid #dcebd9;border-radius:22px;padding:14px;box-shadow:0 6px 18px #274b3312}
+.statusbar{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+.status{font-size:1.3rem;font-weight:800;line-height:1.25}.status.alert{color:#b3261e}.status.busy{color:#4c6d5e}
+.status.win{color:#1d7a4c}.status.lose{color:#8a4b14}.status.drawn{color:#35576e}
+.substatus{color:#4f6a5b;font-size:1rem;margin-top:2px}.turn{color:#4f6a5b;font-size:1rem;white-space:nowrap}
+.caps{min-height:30px;font-size:.95rem;color:#3e5a4c;display:flex;align-items:center;flex-wrap:wrap;gap:2px;margin:4px 0}
+.caps b{margin-right:6px;font-weight:650}
+.message{min-height:1.4em;margin:8px 2px;font-size:1rem;line-height:1.45;color:#2c4e3f}
+.board{margin:0 auto;display:grid;user-select:none;-webkit-user-select:none;width:100%;position:relative}
+.cell{border:0;padding:0;margin:0;position:relative;display:grid;place-items:center;background:transparent;min-width:0;min-height:0;-webkit-tap-highlight-color:transparent}
+.cell>*{grid-area:1/1}
+/* Western chess board */
+.board.cb{grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1/1;max-width:560px;border:6px solid #5f8a6c;border-radius:10px;overflow:hidden}
+.cb .cell.light{background:#f2e3c4}.cb .cell.dark{background:#86ab8f}
+.cb .pc{font-family:"Segoe UI Symbol","Noto Sans Symbols 2","Noto Sans Symbols2","DejaVu Sans","Apple Symbols",serif;font-size:min(9.6vw,52px);line-height:1;z-index:2;position:relative}
+.pc.w{color:#fff;text-shadow:0 0 1px #111,1px 1px 0 #1d2a24,-1px -1px 0 #1d2a24,1px -1px 0 #1d2a24,-1px 1px 0 #1d2a24,0 2px 3px #0006}
+.pc.b{color:#16221c;text-shadow:0 0 2px #ffffffaa}
+.cb .rk,.cb .fl{position:absolute;font-style:normal;font-size:min(2.6vw,13px);font-weight:700;color:#2f5140;opacity:.8;z-index:1}
+.cb .rk{top:2px;left:3px}.cb .fl{bottom:1px;right:4px}
+.cb .cell.last::before{content:"";position:absolute;inset:0;background:#f7d65c73}
+.cb .cell.sel::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 4px #1f6d50;background:#bfe3c855}
+.cb .cell.dot::after{content:"";width:30%;height:30%;border-radius:50%;background:#1f5f45a6;z-index:3}
+.cb .cell.cap::after{content:"";position:absolute;inset:4%;border-radius:50%;border:4px solid #1f5f45b3;z-index:3}
+.cb .cell.hint::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 5px #d18b12;background:#ffd36a66;animation:pulse 1.2s ease-in-out infinite alternate}
+.cb .cell.check::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#ff3b30cc 0,#ff3b3055 45%,transparent 72%)}
+/* Chinese chess board: pieces on intersections */
+.board.xq{grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(10,1fr);aspect-ratio:9/10;max-width:560px;background:#ebcd96;border:6px solid #b08550;border-radius:12px;box-shadow:inset 0 0 0 2px #f5dfb2}
+.xq-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.xq-lines line,.xq-lines polyline{stroke:#6f5128;stroke-width:3;fill:none}.xq-lines .xq-frame{stroke:#6f5128;stroke-width:6;fill:none}
+.xq-lines .river{font:700 58px "Songti SC","STKaiti","KaiTi","Noto Serif CJK SC","Noto Serif CJK TC",serif;fill:#7d5d2f;opacity:.75;text-anchor:middle;dominant-baseline:middle}
+.xq .pc{width:90%;height:90%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff7e4,#efd9ad 70%,#d9bb82);
+ font:800 min(6vw,32px)/1 "Songti SC","STKaiti","KaiTi","Noto Serif CJK SC","Noto Serif CJK TC","PMingLiU",serif;box-shadow:0 2px 3px #4a361a80,inset 0 0 0 2px #fff4dc,inset 0 0 0 4px currentColor;position:relative;z-index:2;text-shadow:none}
+.xq .pc.w{color:#b3261e}.xq .pc.b{color:#1e2b26}
+.xq .cell.dot::after{content:"";width:28%;height:28%;border-radius:50%;background:#1f6d50cc;z-index:3;box-shadow:0 0 0 3px #ffffffaa}
+.xq .cell.cap .pc{box-shadow:0 0 0 4px #1f6d50,inset 0 0 0 2px #fff4dc,inset 0 0 0 4px currentColor}
+.xq .cell.sel .pc{transform:translateY(-3px) scale(1.06);box-shadow:0 0 0 4px #1f6d50,0 6px 8px #4a361a80,inset 0 0 0 2px #fff4dc,inset 0 0 0 4px currentColor}
+.xq .cell.last::before{content:"";position:absolute;width:86%;height:86%;border-radius:50%;border:3px dashed #2f7b5c;z-index:1}
+.xq .cell.hint::before{content:"";position:absolute;width:96%;height:96%;border-radius:50%;background:#ffd36a99;box-shadow:0 0 0 4px #d18b12;z-index:1;animation:pulse 1.2s ease-in-out infinite alternate}
+.xq .cell.check .pc{box-shadow:0 0 0 5px #ff3b30,0 0 14px 4px #ff3b30aa,inset 0 0 0 2px #fff4dc,inset 0 0 0 4px currentColor}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.cell.hint::before{animation:none}}
+.pc.mini{font-size:1.35rem;line-height:1}.xq .pc.mini,.kind-xiangqi .pc.mini{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:16px;background:#f2dfb5;box-shadow:inset 0 0 0 2px currentColor;font-family:"Songti SC","STKaiti","Noto Serif CJK SC",serif;font-weight:800;text-shadow:none}
+.kind-xiangqi .pc.w{color:#b3261e;text-shadow:none}.kind-xiangqi .pc.b{color:#1e2b26;text-shadow:none}
+.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.btn{min-height:54px;border:2px solid #b9d5bf;border-radius:14px;background:#e9f4ec;padding:10px 6px;font-weight:750;color:#1f5540;font-size:1rem}
+.btn:disabled{opacity:.45;cursor:default}.btn.primary{background:#1f6d50;border-color:#1f6d50;color:#fff}
+.panel{background:#f1f8f1;border:2px solid #a9cdb1;border-radius:16px;padding:12px;margin:10px 0}.panel p{margin:0 0 10px;font-weight:650;font-size:1.05rem}
+.panel .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.promo-row{grid-template-columns:repeat(4,1fr)!important;margin-bottom:8px}
+.promo-row .btn{display:flex;flex-direction:column;align-items:center;gap:2px}.promo-row .pc{font-size:2rem;font-family:"Segoe UI Symbol","Noto Sans Symbols 2","DejaVu Sans",serif}.promo-row small{font-size:.8rem}
+details{margin-top:12px;border-top:1px solid #e1ece0;padding-top:10px}summary{font-weight:750;cursor:pointer;min-height:40px;display:flex;align-items:center;font-size:1.05rem}
+.note{line-height:1.6;color:#2f4b3e}.history{line-height:1.8;color:#2f4b3e;font-size:1rem;word-spacing:2px}
+details h3{font-size:1.05rem;margin:14px 0 8px}
+.guide{display:grid;gap:10px}.g-row{display:flex;gap:10px;align-items:center;line-height:1.45}
+.g-pc{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;font-size:30px;border-radius:10px;background:#86ab8f}
+.kind-xiangqi .g-pc{border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff7e4,#efd9ad 70%,#d9bb82);font:800 24px/1 "Songti SC","STKaiti","Noto Serif CJK SC",serif;box-shadow:inset 0 0 0 3px currentColor}
+.notice{color:#4f6a5b;font-size:.95rem;text-align:center;margin-top:16px}
+[hidden]{display:none!important}
+@media(max-width:440px){.wrap{padding:8px 6px 32px}.hero{padding:12px 14px 14px}.hero h1{font-size:1.45rem}.card{padding:10px 6px}.btn{font-size:.95rem}.xq .pc{box-shadow:0 1px 2px #4a361a80,inset 0 0 0 1px #fff4dc,inset 0 0 0 3px currentColor}}
