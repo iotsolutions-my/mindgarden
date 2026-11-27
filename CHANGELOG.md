@@ -1,5 +1,22 @@
 # MindGarden changelog
 
+## v3.35.0 — Smart City: shape the land, and the canyon swing
+**⛰️ Shape the land (free, like Sea)**
+- New Hill ⛰️ and Mountain 🏔️ tools in the quick-tools row. Both are free.
+- Tap empty land to raise a hill or a mountain. The 🚜 bulldozer flattens it again, also for free.
+- You can build homes and other buildings on hills. Mountains stay natural, apart from scenic lookouts and the canyon swing.
+- Shaped land is saved, survives a reload and stays in place when the city map grows.
+- Hills and mountains have a new look:
+  - Hills are grassy mounds with trees.
+  - Mountains are terraced rock with green ledges and peaks. The more mountains you place side by side, the taller the range grows.
+- This applies to the existing scenery around the map edges too.
+
+**🪂 Canyon swing** (RM 6,000, unlocks at Town level, one per city)
+- Build it on a mountain at a cliff edge: beside the sea, a river, a pond or lower land. A message explains the rule if the spot is wrong.
+- The rock cliff has a concrete deck, a teal steel gantry, a shaded queue shelter with visitors and a safety fence.
+- Two riders swing from the gantry out over the drop and back.
+- +150 visitors, +RM 500/day and a happiness boost.
+
 ## v3.34.3 — Smart City: gentler rain rhythm; fishing jetties never sit over land
 **🌧️ Rain once every 2–3 days, at different times of day**
 - It rained too often: about 2 days in 3 during the monsoon months. Rain now follows a steady rhythm:
