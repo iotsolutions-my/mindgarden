@@ -1,5 +1,12 @@
 # MindGarden changelog
 
+## v3.32.1 — Fix: link previews in WhatsApp, LinkedIn and Facebook
+- Fixed: shared MindGarden links could show only the bare web address, with no title, description or picture.
+- Every page now gives its full address (`og:url`) and an absolute address for the preview picture. Sites that build link previews, such as WhatsApp, LinkedIn and Facebook, need full addresses.
+- The home page, Smart City, Mahjong Garden, Chess, Xiangqi, Tower and Seed Rush each now show their own title and description when shared.
+- Smart City's preview tags were incomplete. They now match the other pages.
+- Game pages build 3.20.4. Only the preview tags changed; gameplay is untouched.
+
 ## v3.32.0 — Smart City: clouds, bigger pedestrians, close-ups in Watch mode
 **Clouds**
 - A few voxel clouds now drift slowly across the sky, with soft see-through shadows moving over the ground below.
