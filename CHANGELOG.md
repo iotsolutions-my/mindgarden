@@ -1,5 +1,35 @@
 # MindGarden changelog
 
+## v3.34.0 — Smart City: beaches, fishing jetties, cruise ships and the Theme park
+**Tidier build list**
+- Road bridge, river, water pond, park and wetland now appear only in the quick-tools row at the top. They are no longer repeated in the building list below.
+- River now has its own icon (🏞️) instead of sharing 🌊 with Sea.
+
+**🏖️ Beach** (RM 900, coast only)
+- Sand, coloured umbrellas, towels, sunbathers and coconut palms.
+- +25 visitors, +RM 60/day and a little extra happiness.
+
+**🎣 Fishing jetty** (RM 1,200, coast only)
+- A wooden jetty reaching out to sea, a fish-market hut, fish crates and anglers with rods.
+- Two fishing boats move about offshore.
+- +12 jobs, +RM 150/day.
+- Beaches and jetties must touch the sea. A clear message explains this if you try to build one inland.
+
+**🛳️ Cruise ships**
+- Every seaport (up to 2) now gets a white cruise ship with lit decks, a red funnel and orange lifeboats.
+- It sails in and out along the real sea route.
+- Cruise passengers add +60 visitors per seaport.
+
+**🎢 Theme park** (unlocks at City level)
+- Upgrade a Fun fair for RM 10,200, or build one new for RM 12,000.
+- Has a fairy-tale castle, a turning Ferris wheel with coloured cabins and a roller coaster train running round its track.
+- Lights glow at night.
+- +260 visitors, +RM 900/day, +60 jobs. It uses some power.
+
+**Also**
+- New building goals: build a beach, build a fishing jetty.
+- Watch mode now also visits beaches, jetties, data centres and car factories.
+
 ## v3.33.0 — Smart City: Malaysian weather, data centres and the car industry
 **🌦️ Weather**
 - The city now has its own daily weather. Before, it only rained during flood or landslide missions.
