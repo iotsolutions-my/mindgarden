@@ -1,5 +1,10 @@
 # MindGarden changelog
 
+## v3.34.1 — Fix: Sentence Detective answers pushed the page sideways on phones
+- Fixed: in harder Sentence Detective puzzles, long answer words such as "straightforward" made the row of 4 answers wider than a phone screen. The last answer was cut off and the game card slid sideways when touched. On a 360-pixel phone the row was 191 pixels too wide.
+- The answers are now a 2 × 2 grid. Very long words wrap inside their button, and each button is bigger and easier to tap.
+- Every game was checked in all 4 languages and all 4 difficulty modes, plus all 50 Sentence Detective puzzles in each mode, on a narrow 360-pixel screen. Nothing overflows sideways any more.
+
 ## v3.34.0 — Smart City: beaches, fishing jetties, cruise ships and the Theme park
 **Tidier build list**
 - Road bridge, river, water pond, park and wetland now appear only in the quick-tools row at the top. They are no longer repeated in the building list below.
