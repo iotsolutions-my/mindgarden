@@ -1,5 +1,48 @@
 # MindGarden changelog
 
+## v3.36.0 — Smart City: racing circuit, seafood, durian, palm oil, wau kites, weddings and fireworks
+**🏁 Grand Prix circuit** (RM 15,000, City level, one per city)
+- An oval track with red-and-white kerbs and a chequered start line.
+- A grandstand full of fans, pit garages and a lit control tower.
+- Four race cars lap the track all day.
+- +400 visitors, +RM 1,500/day and 80 jobs.
+- New mission: 🏁 **Race weekend**. Host the race at your circuit for a big tourism boost, or run a big-screen watch party in the park.
+
+**🦐 Seafood restaurant** (RM 1,800, Town level, coast only)
+- Stands on stilts at the water's edge, with a red roof and a deck over the sea.
+- Glowing live-seafood tanks, red lanterns and outdoor tables with red chairs.
+- +35 visitors, +RM 280/day and 16 jobs.
+
+**🍈 Durian stall** (RM 400)
+- A wooden stall with a green canopy, piles of durians and customers.
+- In durian season (June–August and November–January, by your real calendar), the piles grow and income doubles.
+- New mission: 🌳 **Durian season**, with a durian feast at your stalls or a pop-up durian market.
+
+**🌴 Oil palm estate** (RM 1,500)
+- Rows of oil palms, sometimes with a harvest lorry loaded with fruit bunches.
+- +25 jobs, +RM 220/day.
+
+**🪁 Wau kites**
+- On sunny, cloudy and dry days, residents fly colourful wau kites over the parks.
+- The kites have wide wings, a crescent tail and long ribbons, and sway in the wind.
+- No kites in rain, haze or at night.
+
+**💍 Wedding reception (kenduri)**
+- A new mission. Choose a canopy at the community hall, or a canopy on the street with a road closure.
+- On the street: a white-and-gold wedding canopy, a pelamin (bridal dais), round tables and guests in festive colours, behind barricades.
+- Weddings close the quiet street outside a family's house, a hall, a park or a place of worship.
+
+**🎆 Fireworks and the New Year countdown**
+- Fireworks light up the night sky after the 🎆 **New Year countdown** mission, Merdeka Day, Malaysia Day and Chinese New Year.
+- They also go off on the real 31 December and 1 January.
+- The fireworks are colourful bursts that rise, spread and fade. They stop if it rains.
+- The New Year countdown is a national celebration, with about 75% of residents joining in.
+
+**Also**
+- Watch mode now visits the circuit, seafood restaurants, the canyon swing and estates.
+- New building goals: build a durian stall, build an oil palm estate.
+- All names, missions and messages are in all 4 languages.
+
 ## v3.35.0 — Smart City: shape the land, and the canyon swing
 **⛰️ Shape the land (free, like Sea)**
 - New Hill ⛰️ and Mountain 🏔️ tools in the quick-tools row. Both are free.
