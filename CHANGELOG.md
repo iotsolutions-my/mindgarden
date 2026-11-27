@@ -1,5 +1,44 @@
 # MindGarden changelog
 
+## v3.33.0 — Smart City: Malaysian weather, data centres and the car industry
+**🌦️ Weather**
+- The city now has its own daily weather. Before, it only rained during flood or landslide missions.
+  - ☀️ Sunny, ⛅ cloudy, ⛈️ afternoon thunderstorm, 🌧️ monsoon rain and 🌫️ hazy days.
+- The chances follow your real calendar month:
+  - November to January: the north-east monsoon, with rain or storms on about half of all days.
+  - March, April and October: afternoon thunderstorms.
+  - June to September: drier, with some haze.
+- Thunderstorms build up in the afternoon, with flashes of lightning. Monsoon rain falls steadily, with short breaks.
+- Overcast days bring extra clouds: white on cloudy days, grey when it rains. About half the pedestrians open umbrellas.
+- Today's weather shows in the status bar, and each new day starts with a weather notice. All text is in all 4 languages.
+- Heavy pollution, or 3 or more data centres without green cooling, makes hazy days more likely. Hot sunny days add 10% to data-centre cooling demand.
+
+**🖥️ Data centre** (RM 9,000, unlocks at City level)
+- Earns up to RM 1,400 a day and creates 45 jobs.
+- Uses a lot of power and water: 62 power units and 34 water units each. With weak power or water, its income drops, down to about a third.
+- Adds pollution and sends up cooling steam. It is a new planning puzzle: build a substation, a water plant or solar nearby.
+
+**🏛️ Mayor's Office: Data centre rules** (appear once you have a data centre)
+
+| Rule | Cost per data centre per day | Effect |
+|---|---|---|
+| Green cooling | RM 300 | Half the pollution, 40% less water, no steam |
+| Solar-powered | RM 200 | 45% less power from the grid |
+| Water recycling | RM 150 | 45% less water |
+
+The panel shows how much power and water your data centres use and the daily cost of the rules.
+
+**🏭 Car industry**
+
+| Building | Price | Unlocks at | Jobs | Income | Notes |
+|---|---|---|---|---|---|
+| 🚘 Car factory | RM 4,200 | Town | 110 | +RM 520/day | Sawtooth roof, chimney smoke, new cars parked out front. Pollutes like a factory |
+| 🔧 Car workshop | RM 500 | start | 14 | +RM 90/day | Car on a lift and a stack of tyres |
+| 📦 Spare-parts warehouse | RM 1,400 | Town | 20 | +RM 170/day | Sends delivery trucks |
+
+- 🚛 Car-carrier trucks loaded with new cars drive from car factories to workshops, malls, petrol stations, shops and the seaport.
+- New building goal: build a car workshop.
+
 ## v3.32.1 — Fix: link previews in WhatsApp, LinkedIn and Facebook
 - Fixed: shared MindGarden links could show only the bare web address, with no title, description or picture.
 - Every page now gives its full address (`og:url`) and an absolute address for the preview picture. Sites that build link previews, such as WhatsApp, LinkedIn and Facebook, need full addresses.
